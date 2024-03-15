@@ -1,5 +1,7 @@
 # KOIN API V2 Wiki 입니다.
 
+## [📗 브랜치 & 커밋컨벤션](https://github.com/BCSDLab/KOIN_API_V2/wiki/%F0%9F%93%97-%EB%B8%8C%EB%9E%9C%EC%B9%98-&-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
+
 ## [📚 코드컨벤션](https://github.com/BCSDLab/KOIN_API_V2/wiki/%F0%9F%93%9A-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## [💡 코드컨벤션 적용하기](https://github.com/BCSDLab/KOIN_API_V2/wiki/%F0%9F%92%A1-%EC%BD%94%EB%93%9C%EC%BB%A8%EB%B2%A4%EC%85%98-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
