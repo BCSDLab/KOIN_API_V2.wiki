@@ -9,9 +9,14 @@ CLI가 편하신 분들은 CLI로 환경 구성 페이지를 확인해주세요
 
 ## MySQL
 
-<img width="792" alt="image" src="https://github.com/BCSDLab/KOIN_API_V2/assets/49794401/20a665e6-6a77-48ff-b2f4-9ac9ef7e757b">
+<img width="557" alt="image" src="https://github.com/BCSDLab/KOIN_API_V2/assets/49794401/91afc485-fe5f-455e-a08e-ff5862cfc0bf">
 
-위와 같은 창이 뜨면 `Container name`, `Host port`에 위 사진처럼 정보를 작성하고 Run을 해줍니다.
+위와 같은 창이 뜨면 `Container name`, `Host port`에 위 사진처럼 정보를 작성해줍니다.
+MySQL같은 경우는 root password를 설정해줘야하기 때문에 environment 쪽에 `MYSQL_DATABASE`, `MYSQL_ROOT_PASSWORD` 속성을 작성해줘야합니다.
+`MYSQL_DATABASE`는 `koin`을
+`MYSQL_ROOT_PASSWORD`에는 본인이 설정할 비밀번호를 작성해주시면 됩니다.
+
+작성 후 하단의 Run을 눌러주면 구동됩니다.
 
 Redis, MongoDB도 위 과정을 동일하게 따라하며 Run 합니다.
 
@@ -29,3 +34,4 @@ Redis, MongoDB도 위 과정을 동일하게 따라하며 Run 합니다.
 
 # 결과
 
+<img width="1438" alt="image" src="https://github.com/BCSDLab/KOIN_API_V2/assets/49794401/5b39e074-8673-4bc3-8044-e85b79c11d17">
