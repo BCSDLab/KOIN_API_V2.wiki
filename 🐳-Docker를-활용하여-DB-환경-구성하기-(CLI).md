@@ -5,7 +5,7 @@ GUI 통한 작업을 원한다면 [🐳 Docker를 활용하여 DB 환경 구성�
 ## MySQL
 
 ```shell
-docker run -d -p 3306:3306 -e MYSQL_ROOT_PASSWORD=qwer1234 --name mysql_container mysql
+docker run -d -p 3306:3306 -e MYSQL_ROOT_PASSWORD=qwer1234 -e MYSQL_DATABASE=koin --name mysql_container mysql
 ```
 이때 설정되는 정보는 다음과 같습니다.
 
