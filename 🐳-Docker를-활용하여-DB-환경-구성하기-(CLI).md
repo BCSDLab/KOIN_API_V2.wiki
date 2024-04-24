@@ -9,9 +9,9 @@ docker run -d -p 3306:3306 -e MYSQL_ROOT_PASSWORD=qwer1234 --name mysql_containe
 ```
 이때 설정되는 정보는 다음과 같습니다.
 
-> username: root
+> **username: root**
 > 
-> password: qwer1234
+> **password: qwer1234**
 
 본인의 값에 맞게 MYSQL_ROOT_PASSWORD 값을 수정하면 됩니다.
 
