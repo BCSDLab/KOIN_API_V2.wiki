@@ -23,5 +23,6 @@
 
 
 # Infra Architecture
-<img width="1400" alt="infra_architecture" src="https://github.com/BCSDLab/KOIN_API_V2/assets/49794401/9cfcd513-3125-4fab-a4cb-0fc916c87b78">
+<img width="1200" alt="infra_architecture" src="https://github.com/BCSDLab/KOIN_API_V2/assets/49794401/53074f8f-8a14-469a-a8ff-66d2bee0e836">
+
 
