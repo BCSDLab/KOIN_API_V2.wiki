@@ -20,10 +20,10 @@
 
 
 ## Infra
-<img width="600" alt="tech_stack_infra" src="https://github.com/BCSDLab/KOIN_API_V2/assets/49794401/2861089d-22a8-432c-8d10-3f9f108e2a2b">
+<img width="800" alt="tech_stack" src="https://github.com/user-attachments/assets/094c0b3d-66b2-4f44-9603-cd0f708f1aa7">
 
 
 # Infra Architecture
-<img width="1200" alt="infra_architecture" src="https://github.com/BCSDLab/KOIN_API_V2/assets/49794401/53074f8f-8a14-469a-a8ff-66d2bee0e836">
+<img width="800" alt="tech_stack" src="https://github.com/user-attachments/assets/9f79080c-8eae-4e43-82d6-470edf9f017e">
 
 
