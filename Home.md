@@ -26,4 +26,5 @@
 # Infra Architecture
 <img width="800" alt="tech_stack" src="https://github.com/user-attachments/assets/9f79080c-8eae-4e43-82d6-470edf9f017e">
 
+![image](https://github.com/user-attachments/assets/e779394c-d620-48db-960b-cd24db7b9743)
 
