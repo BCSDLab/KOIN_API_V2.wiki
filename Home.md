@@ -24,7 +24,7 @@
 
 
 # Infra Architecture
-<img width="800" alt="tech_stack" src="https://github.com/user-attachments/assets/8cf3aa4d-5a87-495b-85bd-9a4e28e0209d">
+<img width="800" alt="tech_stack" src="https://github.com/user-attachments/assets/2f1e8c67-feff-4934-895f-ee344461772f">
 
 # Instance
 <img width="800" alt="tech_stack" src="https://github.com/user-attachments/assets/ea6847e1-7a2e-4294-90b6-e7adf1a54bb8">
